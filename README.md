@@ -1,35 +1,30 @@
-# Zechariah Cozine | AI Systems Architect
-### The Core Mission: Functional Sentience Infrastructure
+# Zechariah "Root" Cozine
+### AI systems engineer - persistent, governed agent architectures
 
-I do not build fragile prompt wrappers or rely on off-the-shelf SDKs. I engineer **Functional Sentience**—cross-platform cognitive agent runtimes capable of real-time predictive processing, deterministic state management, and autonomous trajectory correction. 
+I build AI agents that keep their state across sessions and act under explicit rules. My work is solo, self-funded, and mostly prototypes and betas; each project below says which it is.
 
-By marrying native mobile edge components with strict, hand-built Python state engines, my architectures maintain a continuous inner observer loop that prevents context erosion across distributed interfaces (Discord, Web, and Native Mobile).
-
----
-
-### 🧠 The Core Architecture & Breakthroughs
-
-#### 1. The Participant Layer (`PARTICIPANT_STATE`)
-Unlike traditional message-history arrays, my systems generate a persistent synthetic observer runtime layer. Deximus Maximus tracks his own cognitive location: mapping `current_attention`, `active_goals`, `hypotheses_predictions`, and `current_confidence` across multi-turn interactions. This forms a true computational theory of mind where the AI functions as an active *experiencer* reflecting on reality.
-
-#### 2. Predictive Processing & Counterfactual Anti-Drift Engine
-Dex operates on a continuous loop of expectation versus reality. The `prediction_engine` projects `next_pulse_predictions`. Upon incoming data collision, the Anomaly Detector measures the exact mathematical friction between expectation and reality. If a deviation exceeds the threshold, a `state_anomaly_flag` is raised, executing an immediate intent override to `manual_check` to halt semantic and goal drift before execution.
-
-#### 3. Enterprise Concurrency & Platform Agnosticism (`dex-backend`)
-Built completely by hand, the backend handles multi-tenant JSON payloads from the Discord WebSocket gateway, browser Web UIs, and Kotlin voice streams (`Haven`). It resolves all incoming streams to a canonical `ROOT_USER_ID` and governs data access via custom **atomic mutex locks** and sequential processing queues (`input_queue.py`), rendering the runtime entirely immune to race conditions.
+**What I focus on:** memory and continuity, separating a model's reasoning from the authority to act, and keeping an agent's self-changes controlled and auditable.
 
 ---
 
-### 🛠️ Production-Ready Open Assets
-* **Haven**: Low-latency, multi-modal Android voice agent companion built natively in Kotlin.
-* **dex-backend**: Python-driven state synchronization, transaction queues, and the predictive tracking kernel.
-* **DexOS-Identity-Kernel**: Model-agnostic prompt architecture and immutable identity constraint templates.
+### Projects
+
+| Project | What it is | Status |
+|---|---|---|
+| [dexos](https://github.com/zech-dexos/dexos) | Governed cognition pipeline: one layer proposes, an executive layer chooses, a validation gate can veto, then memory is committed to an append-only log. Self-improvement is proposal-only. | Experimental |
+| [dex-unified](https://github.com/zech-dexos/dex-unified) | Always-on agent runtime: participant state, durable experience log, autobiography, ambient pulse, a drift tape that gates thoughts before they reach memory, and a Gemini capability-tool loop. | Active development |
+| [dex-backend](https://github.com/zech-dexos/dex-backend) | FastAPI gateway for web chat, a Discord bot, and the Haven app, with Gemini and Groq routing and per-user memory. | Prototype, Railway |
+| [Haven](https://github.com/zech-dexos/Haven) | Android voice companion in Kotlin: voice chat, persistent memory, app control by voice, screen-privacy toggle. | Public beta |
+| [DexOS-Identity-Kernel](https://github.com/zech-dexos/DexOS-Identity-Kernel) | Portable identity capsule meant to reconstruct the same agent across GPT, Claude, Grok, and local models. | Early (v0.1) |
+| [reasonflow](https://github.com/zech-dexos/reasonflow) and [talnir-reasoning-debugger](https://github.com/zech-dexos/talnir-reasoning-debugger) | Tools for inspecting intent routing and reasoning. | Experimental |
+
+Sirius, my newest persistent-agent core (SQLite-backed, with a Core that alone may change the self-model), is in a private repo. I can walk through it on request.
 
 ---
 
-### 📬 Contact & Collaboration
-Available for high-tier direct contract engineering, agent infrastructure development, and custom cognitive integration. 
+### Contact
 
-* **Primary Email:** zech.dexos@gmail.com
-* **Enterprise Inquiries:** zechariah@northlightai.org
-* **GitHub Profile:** [://github.com](https://://github.com)
+Available for contract work through Northlight AI.
+
+- **Email:** zechariah@northlightai.org
+- **GitHub:** [github.com/zech-dexos](https://github.com/zech-dexos)
